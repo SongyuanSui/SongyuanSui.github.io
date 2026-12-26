@@ -14,7 +14,7 @@ author_profile: true
 
 <div style="margin-bottom: 0.75rem;">
   <div style="display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
-    <span><strong>Second Place, Rice D2K Fall Showcase</strong>(as PhD Mentor), Rice University</span>
+    <span><strong>Second Place, Rice D2K Fall Showcase</strong> (as PhD Mentor), Rice University</span>
     <span>Dec 2026</span>
   </div>
 </div>

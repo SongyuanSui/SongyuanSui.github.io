@@ -49,6 +49,12 @@ author_profile: true
   </div>
 </div>
 
+## Mentorship
+
+<div style="margin-bottom: 0.75rem;">
+  <span><strong>IBM Latent Spacers</strong> (PhD Mentor), Rice D2K Lab, Fall 2026. <a href="https://lnkd.in/p/g95he8v4"><strong>Second Place</strong></a> at the D2K Fall Showcase.</span>
+</div>
+
 ## Academic Service
 
 <div style="margin-bottom: 0.75rem;">
@@ -60,7 +66,7 @@ author_profile: true
 </div>
 
 <div style="margin-bottom: 0.75rem;">
-  <span><em>Judge</em>: Baker Institute AI Public Policy Competition 2026.</span>
+  <span><em>Judge</em>: <a href="https://lnkd.in/p/gj_V_AmQ">Baker Institute AI Public Policy Competition 2026</a>.</span>
 </div>
 
 ## Invited Talks
