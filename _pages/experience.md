@@ -46,6 +46,7 @@ author_profile: true
   </div>
 </div>
 
+<!--
 <div style="margin-bottom: 0.75rem;">
   <div style="display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap;">
     <span><strong>Samsung Electronics America</strong></span>
@@ -59,3 +60,4 @@ author_profile: true
     <span>Topic: RL-style LLM Agent Harness for Structured-Data Reasoning</span>
   </div>
 </div>
+-->
