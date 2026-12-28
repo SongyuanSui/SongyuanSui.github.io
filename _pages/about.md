@@ -23,7 +23,7 @@ Research Interests
 ======
 My research focuses on building efficient, reliable, and adaptive AI systems that can personalize to users, reason across modalities, and interact with external tools and environments.
 
-- **LLM Post-Training for Personalization & Recommendation** I study cold-start, parameter-efficient adaptation, and Mixture-of-Experts for scalable personalized LLMs and recommendation systems. My research focuses on SFT and GRPO/RLVR, including dynamic composition of shared low-rank factors and reward design for transferring collaborative knowledge from recommender systems to LLMs. [[LINEUP]](https://arxiv.org/abs/2610.02353)[[CoProfile]](https://songyuansui.github.io/publications/)
+- **LLM Post-Training for Personalization & Recommendation** I study cold-start, parameter-efficient adaptation, and Mixture-of-Experts for scalable personalized LLMs and recommendation systems. My research focuses on SFT and GRPO/RLVR, including dynamic composition of shared low-rank factors and reward design for transferring collaborative knowledge from recommender systems to LLMs. [[LINEUP]](https://arxiv.org/abs/2610.02353) [[CoProfile]](https://songyuansui.github.io/publications/)
 
 - **Multimodal Learning & Vision-Language Models:** I study robust representation learning across vision, language, and time-series modalities. My research spans missing-modality robustness, model editing, and test-time adaptation in multimodal and vision-language models, as well as time-series foundation models. [[GU]](https://arxiv.org/abs/2610.04792) [[ASSET]](https://neurips.cc/virtual/2026/loc/atlanta/poster/153026) [[CAST]](https://arxiv.org/abs/2609.27825) [[LTSM]](https://dl.acm.org/doi/10.1145/3787470.3787475)
 
